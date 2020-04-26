@@ -1,0 +1,19 @@
+Welcome to the configs wiki!
+
+<! Doctype html>
+<html lang="es">
+	<head>
+	<body>
+		<meta charset+"utf-8">
+		<meta http-equiv="X-VA-Compatible content="IE=ege">
+		<meta name="viewport" content="widht=devise-withe initial-scales=1">
+		<title><link href="https://m.facebook.com/groups/345532809514060" rel="stylesheet"> para Gob.mx</title>
+	<link href="https://framework-gb.cdn.gob.mx/assets/styles/main.css" rel="stylesheet">
+	<link href="https://framework-gb.cdn.gob.mx/assets/styles/main.css" rel="stylesheet">
+	  $gmx(document).ready(fuction(){
+	    ...
+	  });
+	  $gmx(document).ready(fuction()
+	</script>
+	</head>
+	</body>
